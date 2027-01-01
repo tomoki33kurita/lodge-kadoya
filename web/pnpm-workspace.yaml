@@ -1,0 +1,7 @@
+# ホームディレクトリの pnpm-workspace.yaml をルートと誤認しないよう、このファイルは必須
+packages:
+  - "."
+
+# ビルド済みバイナリが optionalDependencies で入るため、postinstall は不要
+ignoredBuiltDependencies:
+  - unrs-resolver
