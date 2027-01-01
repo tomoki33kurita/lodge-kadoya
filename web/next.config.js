@@ -5,6 +5,9 @@ const nextConfig = {
   turbopack: {
     root: process.cwd(),
   },
+  experimental: {
+    agentUpgrade: 'security',
+  },
 }
 
 module.exports = nextConfig
