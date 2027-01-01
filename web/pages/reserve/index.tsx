@@ -253,12 +253,13 @@ const Reserve: React.FC = () => {
                         // 残りわずか
                         case "2026/12/28":
                         case "2026/12/29":
+                        case "2027/02/19":
                           return "few" // 平日
                         case "2027/01/02":
-                        case "2027/01/23":
-                        case "2027/03/06":
+                        case "2027/03/20":
                           return "few__saturday" // 土曜日
                         case "2026/12/27":
+                        case "2027/02/21":
                           return "few__sunday" // 日曜日
                         case "2027/01/01": // 元日
                         case "2027/02/11": // 建国記念の日
@@ -271,10 +272,13 @@ const Reserve: React.FC = () => {
                         case "2027/02/26":
                           return "full" // 平日
                         case "2027/01/09":
+                        case "2027/01/23":
                         case "2027/01/30":
                         case "2027/02/06":
                         case "2027/02/13":
+                        case "2027/02/20":
                         case "2027/02/27":
+                        case "2027/03/06":
                         case "2027/03/13":
                           return "full__saturday" // 土曜日
                         case "2027/01/10":
